@@ -2,7 +2,7 @@
 **Owner:** Aryanna Mason (@am2290445)  
 **Plan date:** November 13, 2026; revised November 30, 2026  
 **Status:** Planning document; site, review and usability checks not claimed complete  
-**Career research source:** [AI Career Research](https://github.com/am2290445/career-portfolio) ([site link listed in its README](https://am2290445.github.io/career-portfolio/); deployment should be checked before citing it as live).
+**Career research source:** [AI Career Research](https://github.com/am2290445/career-portfolio) ([site link listed in its README])(https://am2290445.github.io/career-portfolio/); deployment should be checked before citing it as live).
 
 ## Purpose, reader and evidence
 **Primary reader:** Recruiter or internship hiring manager evaluating an early-career candidate for enterprise data, software and related roles roles.  
