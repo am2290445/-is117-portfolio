@@ -12,19 +12,42 @@
 **Career research used:** My career research focuses on opportunities in the technology field, particularly Data Engineering, Software Engineering, and Information Systems. I am interested in how data, programming, and emerging technologies can be used to solve problems and improve business operations. My academic background includes an Associate degree in Business Administration, and I am currently pursuing a degree in Business and Information Systems at NJIT. Through my coursework and projects, I have developed skills in Python programming, database management, web development, research, and problem-solving. My long-term goal is to continue my education by pursuing a Master's degree in Information Systems while gaining the technical knowledge and practical experience needed to build a career in data engineering, software development, or related technology fields.
 
 ## Compare two short approaches
-| Approach | Main structure | Benefits | Tradeoff |
-|---|---|---|---|
-| A. Project-first (selected) | Brief introduction → featured projects → skills/experience → résumé/contact | Evidence is easy for employers to inspect; concise presentation | Professional story needs a clear short introduction |
-| B. Story-first | Long about-me narrative → experience → projects → contact | More personal context | Recruiters may need to scroll before finding project links |
+**Layout A:** Project-First
+
+This layout begins with a short introduction, followed by featured projects, skills and experience, and résumé/contact information. It allows recruiters to find evidence of my work quickly without reading through a lengthy biography.
+
+**Layout B:** Story-First
+
+This layout begins with a longer personal introduction and background, followed by experience, projects, and contact information. It provides more personal context but requires visitors to scroll further before reaching my projects.
+
+I chose Layout A because recruiters should be able to identify my technical interests and explore my work within a short visit.
+
+For development, I plan to use Next.js and React to create reusable project cards and interactive components. I will use GitHub Pages to publish the portfolio. This approach will allow me to practice React development while creating an organized and responsive website.
+
+The visual design will use neutral colors, clean typography, and a simple navigation system. My website will include Home, About Me, Projects, Technical Skills, Education, Professional Experience, and Contact.
+
+This design will communicate professionalism, organization, and technical ability while allowing my projects to demonstrate my experience rather than relying only on descriptions.
 
 **Decision:** Choose **A, project-first**, because evidence, clear links and readability are the visitor's priority. This is a planned design decision, not a tested user preference.
 
 ## Four user stories and observable acceptance checks
 
-1. **As a recruiter**, I want to quickly understand Aryanna's background and career interests so I can decide whether to explore her projects and skills. **Check:** On the homepage, a reviewer can identify her field of study, career goals, and at least one featured project without having to read through long paragraphs.
-2. **As a hiring manager**, I want to access Aryanna's projects so I can see her technical skills and experience. **Check:** The Elsewhere Brand Studio, Tastee Cafe group project, and AI Career Portfolio each have clearly labeled GitHub links that lead to the correct repositories.
-3. **As a potential employer**, I want to access Aryanna's professional profiles and résumé so I can learn more about her education, skills, and qualifications. **Check:** GitHub and LinkedIn links lead to her actual profiles, and her résumé is accessible and readable on both desktop and mobile devices.
-4. **As a visitor using my phone**, I want the portfolio to be easy to navigate so I can find information without constantly zooming in or scrolling through difficult layouts. **Check:** At approximately 375px screen width, the navigation, project sections, text, and links remain readable and usable. Keyboard navigation and visible focus should also work correctly.
+**User Story 1: Understanding My Background**
+- **As a recruiter**, I want to understand Aryanna's educational background and career interests so I can determine whether her experience aligns with an internship opportunity.
+- **Check:** The homepage introduces my Business and Information Systems background, identifies my technology career interests, and features at least one project without requiring visitors to read lengthy paragraphs.
+   
+**User Story 2: Exploring My Individual Project**
+- **As a hiring manager**, I want to explore the Elsewhere T-shirt brand project so I can understand my experience with web development, branding, and design decisions.
+- **Check:** The project includes a description of my contributions, relevant screenshots, and a working GitHub repository link that allows visitors to inspect the source code.
+
+**User Story 3: Accessing My Professional Information**
+- **As a hiring manager**, I want to access Aryanna's résumé, GitHub, and LinkedIn profiles so I can learn more about her qualifications and professional development.
+- **Check:** The résumé is accessible as a readable document, and the GitHub and LinkedIn links lead to my actual profiles
+
+**User Story 4: Using the Portfolio on a Phone**
+- **As a visitor using a mobile device,** As a visitor using a mobile device, I want to navigate the portfolio easily so I can explore projects and open their repositories without difficulty.
+
+- **Check:** At approximately 375px screen width, the navigation, text, project cards, and links remain readable and usable. Keyboard navigation and visible focus indicators also work correctly.
 
 
 ## Essential pages / features and destinations
@@ -35,10 +58,10 @@
 | GitHub profile | Link to own profile | https://github.com/am2290445 |
 | LinkedIn profile | Link to own profile, no guessed URL | www.linkedin.com/in/aryanna-mason/ (user-provided; link functionality not independently checked) |
 | Résumé | Downloadable/readable PDF or accessible page, no invented credentials | [Public résumé](RESUME.md) — readable Markdown version, personal phone and email removed |
-| Project repository 1 — Elsewhere (T-shirt) | Repository and, when working, site | https://github.com/mishkhurshid/is-117-brand-studio / https://mishkhurshid.github.io/is-117-brand-studio/ |
+| Project repository 1 — Elsewhere (T-shirt) | Repository and, when working, site | https://github.com/am2290445/is117-brand-studio (**the app working site will be added shortly**)|
 | Project repository 2 — Tastee Cafe (group business) | Repository and research documentation site | [https://github.com/am2290445/is117-brand-studio] / https://github.com/am2290445/is117-brand-studio |
-| Project repository 3 — Portfolio (this project) | Own GitHub repository and future deployed site | https://github.com/am2290445/is117-portfolio(https://github.com/am2290445/-is117-portfolio) (created; live site not yet deployed) |
-| Optional featured project — AI Career Research | Existing career research repository | https://github.com/mishkhurshid/ai-career-research |
+| Project repository 3 — Portfolio (this project) | Own GitHub repository and future deployed site | https://github.com/am2290445/is117-portfolio (created; live site not yet deployed) |
+| Optional featured project — AI Career Research | Existing career research repository | https://github.com/am2290445/career-portfolio
 | Contact | Approved professional contact method, no invented address | Pending choice |
 
 **Record location:** This plan now lives in the individual portfolio repository. Earlier initial drafting was recorded in AI Career Research; see its commit history.
