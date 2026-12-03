@@ -1,10 +1,10 @@
 # Aryanna Mason — IS117 portfolio
-**Review 2**: Build Portfolio
+**Current Milestone:** [Review 2](PLAN.md) - Build Portfolio
   
 ## Build A and Build B
 
-- **Build A (neutral, editorial, project-first):** [Open Build A](https://am2290445.github.io/-is117-portfolio/build-a/)
-- **Build B (navy, soft red, and warm neutral):** [Open Build B](https://am2290445.github.io/-is117-portfolio/build-b/)
+- **Build A:** [Open Build A](https://am2290445.github.io/-is117-portfolio/build-a/)
+- **Build B:** [Open Build B](https://am2290445.github.io/-is117-portfolio/build-b/)
 - **Repository and setup:** [am2290445/-is117-portfolio](https://github.com/am2290445/-is117-portfolio) · [Portfolio plan](PLAN.md)
 - **Résumé:** [Open résumé](RESUME.md)
 
@@ -12,7 +12,7 @@ Each homepage shows editorial photos and project synopses with direct links to t
 
 ## Project work, status, and AI assistance
 
-- **Elsewhere — individual project:** Read the [Build A story](https://am2290445.github.io/-is117-portfolio/build-a/elsewhere.html) or [Build B story](https://am2290445.github.io/-is117-portfolio/build-b/elsewhere.html). **Finished:** I developed the brand identity and contributed to the website, including its product display and demo shopping interactions. **Planned:** Final repository review and publishing. The [current project repository and setup notes](https://github.com/am2290445/is117-brand-studio) contain the code.
+- **Elsewhere — individual project:** Open: [Build A](https://am2290445.github.io/-is117-portfolio/build-a/elsewhere.html) or [Build B](https://am2290445.github.io/-is117-portfolio/build-b/elsewhere.html). **Finished:** I developed the brand identity and contributed to the website, including its product display and demo shopping interactions. **Planned:** Final repository review and publishing. The [current project repository and setup notes](https://github.com/am2290445/is117-brand-studio) contain the code.
 - **Tastee Cafe — group project, in progress:** Read the [Build A story](https://am2290445.github.io/-is117-portfolio/build-a/tastee.html) or [Build B story](https://am2290445.github.io/-is117-portfolio/build-b/tastee.html). **Finished:** I verified the official Dunkin and Gregorys pages and added dated research findings, merged in [PR #4](https://github.com/mishkhurshid/is117-group-business/pull/4). **Planned:** Peer retry and mobile/source-link checks. The [shared project repository](https://github.com/mishkhurshid/is117-group-business) is the current group version; see the [team contribution record](https://github.com/mishkhurshid/is117-group-business/blob/main/docs/team-and-review.md) and [research notes](https://github.com/mishkhurshid/is117-group-business/blob/main/docs/research.md). The cafe concept is team work; my linked contribution is the source verification and research.
 - **AI use:** AI helped me organize planning and draft or troubleshoot code. I reviewed and revised AI-assisted output and checked project claims against the linked sources.
 
