@@ -2,26 +2,24 @@
 
 ## Build A and Build B
 
-- **Build A (modern, neutral, project first):** [Open Build A](https://am2290445.github.io/-is117-portfolio/build-a/)
-- **Build B (warm, colorful, story first):** [Open Build B](https://am2290445.github.io/-is117-portfolio/build-b/)
-- **Repository:** [am2290445/-is117-portfolio](https://github.com/am2290445/-is117-portfolio)
-- **Plan, setup, and résumé:** [Portfolio plan](PLAN.md) · [Résumé](RESUME.md)
+- **Build A (neutral, editorial, project-first):** [Open Build A](https://am2290445.github.io/-is117-portfolio/build-a/)
+- **Build B (bright, colorful, story-led):** [Open Build B](https://am2290445.github.io/-is117-portfolio/build-b/)
+- **Repository and setup:** [am2290445/-is117-portfolio](https://github.com/am2290445/-is117-portfolio) · [Portfolio plan](PLAN.md)
+- **Résumé:** [Open résumé](RESUME.md)
 
-Each build is a complete responsive portfolio with the same information, project stories, résumé and profile links, and three locally stored editorial images. The two designs use different visual themes. The pages are standalone HTML files in `build-a/index.html` and `build-b/index.html`; no packages are required. To preview locally, open either file in a browser or use VS Code Live Server. GitHub Pages is enabled from the main branch at the repository root.
+The home pages show brief project synopses only. Each project’s full story and editorial photo are on a separate page. Both builds present the same portfolio facts in different layouts, colors, wording, and photos. They are static HTML pages; no packages are needed. Preview locally by opening either build’s `index.html` or using VS Code Live Server. GitHub Pages is enabled from the main branch at the repository root.
 
-## Projects, my work, and AI assistance
+## Project work, status, and AI assistance
 
-- **Elsewhere — individual project:** Read the [Elsewhere project story in Build A](https://am2290445.github.io/-is117-portfolio/build-a/#elsewhere-story) or [Build B](https://am2290445.github.io/-is117-portfolio/build-b/#elsewhere-story). I developed the brand identity and website. The [project repository](https://github.com/am2290445/is117-brand-studio) contains the code and project documentation. Core pages and demo shopping interactions are built; final review and publishing remain planned.
-- **Tastee Cafe — group project (in progress):** Read the [Tastee Cafe project story in Build A](https://am2290445.github.io/-is117-portfolio/build-a/#tastee-story) or [Build B](https://am2290445.github.io/-is117-portfolio/build-b/#tastee-story). The [shared team repository](https://github.com/mishkhurshid/is117-group-business) is the current project. My contribution was verifying the original Dunkin and Gregorys pages and adding dated findings, merged in [PR #4](https://github.com/mishkhurshid/is117-group-business/pull/4). See the [team contribution record](https://github.com/mishkhurshid/is117-group-business/blob/main/docs/team-and-review.md) and [research](https://github.com/mishkhurshid/is117-group-business/blob/main/docs/research.md). Peer retry and mobile checks remain open.
-- **AI use:** AI helped me organize and draft planning/code. I reviewed and revised the output and checked project claims against the linked source records.
+- **Elsewhere — individual project:** Read the [Build A story](https://am2290445.github.io/-is117-portfolio/build-a/elsewhere.html) or [Build B story](https://am2290445.github.io/-is117-portfolio/build-b/elsewhere.html). **Finished:** I developed the brand identity and contributed to the website, including its product display and demo shopping interactions. **Planned:** Final repository review and publishing. The [current project repository and setup notes](https://github.com/am2290445/is117-brand-studio) contain the code.
+- **Tastee Cafe — group project, in progress:** Read the [Build A story](https://am2290445.github.io/-is117-portfolio/build-a/tastee.html) or [Build B story](https://am2290445.github.io/-is117-portfolio/build-b/tastee.html). **Finished:** I verified the official Dunkin and Gregorys pages and added dated research findings, merged in [PR #4](https://github.com/mishkhurshid/is117-group-business/pull/4). **Planned:** Peer retry and mobile/source-link checks. The [shared project repository](https://github.com/mishkhurshid/is117-group-business) is the current group version; see the [team contribution record](https://github.com/mishkhurshid/is117-group-business/blob/main/docs/team-and-review.md) and [research notes](https://github.com/mishkhurshid/is117-group-business/blob/main/docs/research.md). The cafe concept is team work; my linked contribution is the source verification and research.
+- **AI use:** AI helped me organize planning and draft or troubleshoot code. I reviewed and revised AI-assisted output and checked project claims against the linked sources.
 
-## Current check record and version choice
+## Check record and version choice
 
-I prefer **Build A’s project-first approach** because it puts project evidence first. This is my design choice, not a result from peer testing.
+I prefer **Build A’s project-first approach** because it introduces the work briefly and opens each full story on its own page. This is my design choice, not a peer-test result.
 
-- Both live pages are available above, and their source, setup instructions, project links, contribution evidence, and résumé are linked here and within the pages.
-- **Live page check (Dec 2, 2026):** Both preview URLs were opened and confirmed to render their page content before this visual update.
-- **Uncoached classmate check on a phone:** pending. Ask a classmate to find both projects, my Tastee Cafe contribution, and my résumé; open my GitHub and LinkedIn profiles and the project code; then complete the same tasks in Build A and Build B. Record what they found, any obstacles, and which version they preferred. Do not coach them.
-- No peer results or completed phone checks are claimed yet.
-
-**Privacy:** Keep the career reflection in Canvas; this public record links to project evidence only.
+- Both live builds, the repository/setup, project code, contribution evidence, and résumé are linked above and from the sites.
+- **Live page check:** Both builds were opened and checked for their project synopses, article pages, profile links, and editorial images.
+- **Uncoached classmate phone check:** Still needed. Ask a classmate to find both projects, my Tastee Cafe contribution, and my résumé; open my GitHub and LinkedIn profiles and the code; then repeat those tasks in both builds. Record what they found, any obstacles, and which build they preferred. Do not coach them or claim results until the check is complete.
+- Keep the career reflection private in Canvas.
