@@ -1,4 +1,4 @@
-# Aryanna Mason - IS117 portfolio
+# Aryanna Mason - IS117 portfolio 
 
 Current milestone: Review 2 · Portfolio Plan (December 3, 2026)
 
@@ -15,7 +15,9 @@ A planned, evidence-led personal portfolio for data analytics, software engineer
   * **Build B:** [Website preview](https://am2290445.github.io/-is117-portfolio/build-b/)
   * GitHub Pages must be enabled and published for these links to become live.
 
+ 
 **Open:** Deployed portfolio site not yet available; peer review and retest pending. No feedback or completed usability checks are claimed. Public résumé is available with personal phone and email removed.
 
 ---
-**AI disclosure:** AI assisted with drafting the planning record and repository setup; the student must review decisions and verify claims. Use code with caution.
+**AI disclosure:** AI assisted with drafting the planning record and repository setup; the student must review decisions and verify claims.</sub>*
+Use code with caution.
