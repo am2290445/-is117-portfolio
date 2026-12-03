@@ -7,7 +7,7 @@
 - **Repository and setup:** [am2290445/-is117-portfolio](https://github.com/am2290445/-is117-portfolio) · [Portfolio plan](PLAN.md)
 - **Résumé:** [Open résumé](RESUME.md)
 
-Each homepage shows editorial photos for both projects. Expand a project title to see its synopsis and link to its separate full article. Other sections open from their headings. Build A uses quiet green and neutral tones; Build B pairs navy and black with a soft red and warm neutral. Both builds present the same portfolio facts in different layouts, wording, and photos. They are static HTML pages; no packages are needed. Preview locally by opening either build’s `index.html` or using VS Code Live Server. GitHub Pages is enabled from the main branch at the repository root.
+Each homepage shows editorial photos and project synopses with direct links to the separate full articles. About Me, My Background, and Contact content is visible as visitors scroll. Build A uses quiet green and neutral tones; Build B pairs navy and black with a soft red and warm neutral. Both builds present the same portfolio facts in different layouts, wording, and photos. They are static HTML pages; no packages are needed. Preview locally by opening either build’s `index.html` or using VS Code Live Server. GitHub Pages is enabled from the main branch at the repository root.
 
 ## Project work, status, and AI assistance
 
