@@ -13,14 +13,12 @@
     h2,h3{letter-spacing:-.04em}h2{font:900 clamp(2rem,4vw,3.2rem)/1 "Arial Black",Arial,sans-serif;margin:0}h3{font:850 clamp(1.25rem,2.6vw,1.9rem)/1.05 "Arial Black",Arial,sans-serif;margin:0}
     .photo-strip{display:grid;grid-template-columns:1fr 1fr;gap:20px;padding:30px 0 43px;border-bottom:1px solid var(--line)}.photo-project{background:var(--card);padding:10px;border:1px solid var(--line);box-shadow:5px 5px 0 var(--navy-soft)}.photo-project:nth-child(2){box-shadow:5px 5px 0 var(--red-soft)}.photo-pair{display:grid;grid-template-columns:1.3fr .7fr;gap:8px;height:clamp(160px,25vw,280px)}.photo-pair img{display:block;width:100%;height:100%;object-fit:cover;background:var(--navy-soft)}.photo-caption{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:11px 4px 3px}.photo-caption strong{font:800 1.2rem "Arial Black",Arial,sans-serif}.photo-caption span{font-size:.7rem;color:var(--muted);font-weight:700;letter-spacing:.1em;text-transform:uppercase}
     .content{padding:43px 0 24px}.section-title{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:17px 0;border-top:3px solid var(--navy)}.section-title small{color:var(--muted);font-size:.76rem;letter-spacing:.1em;text-transform:uppercase}
-    details{border-top:1px solid var(--line)}details:last-child{border-bottom:1px solid var(--line)}summary{cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}
-    .project{margin:14px 0 20px;background:var(--card);border:1px solid var(--line);border-left:5px solid var(--red)}.project:nth-of-type(2){border-left-color:var(--navy)}.project summary{padding:17px 18px}.project summary:focus-visible,.accordion summary:focus-visible{outline:3px solid var(--red);outline-offset:3px}
-    .project-head{display:flex;justify-content:space-between;align-items:center;gap:12px}.project-head .prompt{color:var(--navy);font-size:.83rem;font-weight:800}.project-copy{padding:0 20px 20px;max-width:790px;color:var(--muted)}.project-copy p{margin:4px 0 13px}.project-link{display:inline-block;padding:9px 13px;background:var(--navy);color:white;text-decoration:none;font-weight:800}.project-link:hover{background:var(--red)}
-    .accordion{margin:0}.accordion summary{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;font:800 1.55rem "Arial Black",Arial,sans-serif}.accordion summary:after{content:"+";color:var(--red);font:1.5rem Arial,sans-serif}.accordion[open] summary:after{content:"−"}
-    .accordion-panel{padding:0 0 27px;max-width:900px}.accordion-panel p{margin:0 0 14px;color:var(--muted)}.subheading{font:800 1.6rem "Arial Black",Arial,sans-serif;margin:2px 0 10px}.education{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin:10px 0 23px}.school{padding:18px;background:var(--card);border:1px solid var(--line);border-top:3px solid var(--navy)}.school:nth-child(2){border-top-color:var(--red)}.school h3{font:750 1rem Arial,sans-serif;letter-spacing:0;margin:0 0 6px}.school p{font-size:.92rem;margin:3px 0}.skill-list{display:flex;flex-wrap:wrap;gap:9px}.skill-list span{padding:8px 11px;background:var(--navy-soft);border-radius:4px;font-size:.86rem;font-weight:700;color:var(--navy)}
+    .project{margin:14px 0 20px;padding:17px 18px;background:var(--card);border:1px solid var(--line);border-left:5px solid var(--red)}.project:nth-of-type(2){border-left-color:var(--navy)}
+    .project-head{display:flex;justify-content:space-between;align-items:center;gap:12px}.project h3 a{text-decoration:none}.project h3 a:hover{color:var(--red)}.project-copy{padding-top:9px;max-width:790px;color:var(--muted)}.project-copy p{margin:4px 0 13px}.project-link{display:inline-block;padding:9px 13px;background:var(--navy);color:white;text-decoration:none;font-weight:800}.project-link:hover{background:var(--red)}
+    .section-copy{padding:0 0 27px;max-width:920px}.section-copy p{margin:0 0 14px;color:var(--muted)}.subheading{font:800 1.6rem "Arial Black",Arial,sans-serif;margin:2px 0 10px}.education{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin:10px 0 23px}.school{padding:18px;background:var(--card);border:1px solid var(--line);border-top:3px solid var(--navy)}.school:nth-child(2){border-top-color:var(--red)}.school h3{font:750 1rem Arial,sans-serif;letter-spacing:0;margin:0 0 6px}.school p{font-size:.92rem;margin:3px 0}.skill-list{display:flex;flex-wrap:wrap;gap:9px}.skill-list span{padding:8px 11px;background:var(--navy-soft);border-radius:4px;font-size:.86rem;font-weight:700;color:var(--navy)}
     .contact-links{display:flex;gap:10px 12px;flex-wrap:wrap}.contact-links a{padding:9px 13px;background:var(--red);color:white;text-decoration:none;font-weight:800}.contact-links a:nth-child(2){background:var(--navy)}.contact-links a:nth-child(3){background:var(--ink)}
     .foot{padding:25px 0 35px;color:var(--muted);display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.9rem}.foot a{color:var(--navy);font-weight:800;text-decoration:none}
-    @media(max-width:720px){.shell{width:calc(100% - 30px)}.nav{align-items:flex-start;flex-direction:column;padding:14px 0}.navlinks{gap:9px 15px}.masthead{padding:43px 0 28px;align-items:flex-start;flex-direction:column}.mast-aside{max-width:100%;padding:0 0 0 14px}.photo-strip{grid-template-columns:1fr;gap:17px;padding:22px 0 32px}.photo-pair{height:215px}.section-title{align-items:flex-start;flex-direction:column;gap:6px}.project-head{align-items:flex-start;flex-direction:column}.education{grid-template-columns:1fr}.accordion summary{font-size:1.3rem}}
+    @media(max-width:720px){.shell{width:calc(100% - 30px)}.nav{align-items:flex-start;flex-direction:column;padding:14px 0}.navlinks{gap:9px 15px}.masthead{padding:43px 0 28px;align-items:flex-start;flex-direction:column}.photo-strip{grid-template-columns:1fr;gap:17px;padding:22px 0 32px}.photo-pair{height:215px}.section-title{align-items:flex-start;flex-direction:column;gap:6px}.project-head{align-items:flex-start;flex-direction:column}.education{grid-template-columns:1fr}}
   </style>
 </head>
 <body>
@@ -53,23 +51,13 @@
       </article>
     </div>
     <section class="content" id="projects" aria-labelledby="projects-title">
-      <div class="section-title"><h2 id="projects-title">Projects</h2><small>Choose a title to see its synopsis and full article</small></div>
-      <details class="project">
-        <summary><div class="project-head"><h3>Elsewhere — T-Shirt Brand Studio</h3><span class="prompt">Open project options&nbsp; +</span></div></summary>
-        <div class="project-copy"><p>An individual fashion-brand and website project. I developed the identity and contributed to its product display and demo shopping interactions.</p><a class="project-link" href="elsewhere.html">View the full article →</a></div>
-      </details>
-      <details class="project">
-        <summary><div class="project-head"><h3>Tastee Cafe</h3><span class="prompt">Open project options&nbsp; +</span></div></summary>
-        <div class="project-copy"><p>A proposed student-oriented café concept created with a team. My contribution is source checking and documented research.</p><a class="project-link" href="tastee.html">View the full article →</a></div>
-      </details>
+      <div class="section-title"><h2 id="projects-title">Projects</h2></div>
+      <article class="project"><div class="project-head"><h3><a href="elsewhere.html">Elsewhere — T-Shirt Brand Studio</a></h3></div><div class="project-copy"><p>An individual fashion-brand and website project. I developed the identity and contributed to its product display and demo shopping interactions.</p><a class="project-link" href="elsewhere.html">View the full article →</a></div></article>
+      <article class="project"><div class="project-head"><h3><a href="tastee.html">Tastee Cafe</a></h3></div><div class="project-copy"><p>A proposed student-oriented café concept created with a team. My contribution is source checking and documented research.</p><a class="project-link" href="tastee.html">View the full article →</a></div></article>
     </section>
-    <details class="accordion" id="about">
-      <summary>About Me</summary>
-      <div class="accordion-panel"><h2 class="subheading">Ideas get better when they become real.</h2><p>I’m Aryanna, a Business and Information Systems student at NJIT. I’m curious about how research, design, and technology can turn a starting point into something useful.</p></div>
-    </details>
-    <details class="accordion" id="background">
-      <summary>My background</summary>
-      <div class="accordion-panel">
+    <section class="content" id="about"><div class="section-title"><h2>About Me</h2></div><div class="section-copy"><h3 class="subheading">Ideas get better when they become real.</h3><p>I’m Aryanna, a Business and Information Systems student at NJIT. I’m curious about how research, design, and technology can turn a starting point into something useful.</p></div></section>
+    <section class="content" id="background">
+      <div class="section-title"><h2>My background</h2></div><div class="section-copy">
         <h2 class="subheading">Studies</h2>
         <div class="education">
           <article class="school"><h3>New Jersey Institute of Technology</h3><p>B.S. Business and Information Systems</p><p>Expected graduation · May 2028</p></article>
@@ -77,12 +65,9 @@
         </div>
         <h2 class="subheading">Tools I’m learning</h2>
         <div class="skill-list"><span>Python</span><span>JavaScript (Basic)</span><span>HTML &amp; CSS</span><span>Responsive web design</span><span>Git &amp; GitHub</span><span>VS Code</span><span>Node.js</span><span>Database concepts</span><span>Data management</span><span>Systems analysis</span></div>
-      </div>
-    </details>
-    <details class="accordion" id="contact">
-      <summary>Contact &amp; profiles</summary>
-      <div class="accordion-panel"><p>Find my résumé, professional profile, and code.</p><div class="contact-links"><a href="https://github.com/am2290445/-is117-portfolio/blob/main/RESUME.md">Résumé</a><a href="https://www.linkedin.com/in/aryanna-mason">LinkedIn</a><a href="https://github.com/am2290445">GitHub</a></div></div>
-    </details>
+      </div></div>
+    </section>
+    <section class="content" id="contact"><div class="section-title"><h2>Contact &amp; profiles</h2></div><div class="section-copy"><p>Find my résumé, professional profile, and code.</p><div class="contact-links"><a href="https://github.com/am2290445/-is117-portfolio/blob/main/RESUME.md">Résumé</a><a href="https://www.linkedin.com/in/aryanna-mason">LinkedIn</a><a href="https://github.com/am2290445">GitHub</a></div></div></section>
   </main>
   <footer class="shell foot"><span>© 2026 Aryanna Mason · IS117 Build B</span><a href="../build-a/">See the Build A layout →</a></footer>
 </body>
