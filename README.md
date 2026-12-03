@@ -7,7 +7,7 @@
 - **Repository:** [am2290445/-is117-portfolio](https://github.com/am2290445/-is117-portfolio)
 - **Plan and setup:** [Portfolio plan](PLAN.md) · [Résumé](RESUME.md)
 
-Both pages are standalone HTML files in `build-a/index.html` and `build-b/index.html`; no packages are required. To preview locally, open either file in a browser or use VS Code Live Server. The links above require GitHub Pages to be enabled for this repository.
+Both pages are standalone HTML files in `build-a/index.html` and `build-b/index.html`; no packages are required. To preview locally, open either file in a browser or use VS Code Live Server. GitHub Pages is enabled from the main branch at the repository root.
 
 ## Projects, my work, and AI assistance
 
@@ -20,7 +20,7 @@ Both pages are standalone HTML files in `build-a/index.html` and `build-b/index.
 I prefer **Build A’s project-first approach** because it puts project evidence first. This is my design choice, not a result from peer testing.
 
 - Repository, contribution, and résumé destinations are linked above and from the pages.
-- **Live page check:** pending GitHub Pages setup and publication.
+- **Live page check (Dec 2, 2026):** I opened both preview URLs and confirmed Build A and Build B render their updated page content.
 - **Uncoached classmate check on a phone:** pending. Ask a classmate to find both projects, my Tastee Cafe contribution, and my résumé; open my GitHub and LinkedIn profiles and the project code; then complete the same tasks in Build A and Build B. Record what they found, any obstacles, and which version they preferred. Do not coach them.
 - No peer results or completed phone checks are claimed yet.
 
