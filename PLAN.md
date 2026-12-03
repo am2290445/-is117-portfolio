@@ -1,7 +1,7 @@
 # IS117 Review 2 — Portfolio Plan
 **Owner:** Aryanna Mason (@am2290445)  
 **Plan date:** November 13, 2026; revised December 2, 2026  
-**Status:** Planning record with two static comparison builds prepared; GitHub Pages publication and classmate checks pending  
+**Status:** Two static comparison builds prepared; GitHub Pages is enabled from main/root and both live URLs were verified on Dec 2; classmate check pending  
 **Career reflection:** Kept private in Canvas; this public plan records project evidence only.
 
 ## Purpose, reader and evidence
@@ -20,7 +20,7 @@ This layout begins with a longer personal introduction and background, followed 
 
 I chose Layout A because recruiters should be able to identify my technical interests and explore my work within a short visit.
 
-The submitted Build A and Build B comparison pages are static HTML prototypes. The Next.js and React discussion later in this plan records a future implementation option; those tools are not used by these current builds. GitHub Pages is the planned host for the static previews.
+The submitted Build A and Build B comparison pages are static HTML prototypes. The Next.js and React discussion later in this plan records a future implementation option; those tools are not used by these current builds. GitHub Pages now serves the static previews from the main branch at the repository root.
 
 The visual design will use neutral colors, clean typography, and a simple navigation system. My website will include Home, About Me, Projects, Technical Skills, Education, Professional Experience, and Contact.
 
@@ -60,7 +60,7 @@ This design will communicate professionalism, organization, and technical abilit
 | Résumé | Downloadable/readable PDF or accessible page, no invented credentials | [Public résumé](RESUME.md) — readable Markdown version, personal phone and email removed |
 | Project repository 1 — Elsewhere (individual T-shirt project) | Repository, code, and project documentation | [Repository](https://github.com/am2290445/is117-brand-studio) — core site and demo interactions built; final review and publishing planned |
 | Project repository 2 — Tastee Cafe (group project, in progress) | Shared repository and my documented contribution | [Shared repo](https://github.com/mishkhurshid/is117-group-business) · [My merged PR #4](https://github.com/mishkhurshid/is117-group-business/pull/4) · [Team contribution record](https://github.com/mishkhurshid/is117-group-business/blob/main/docs/team-and-review.md) |
-| Project repository 3 — Portfolio (this project) | Repository, plan/setup, and two comparison builds | [Repository](https://github.com/am2290445/-is117-portfolio) · [Build A](https://am2290445.github.io/-is117-portfolio/build-a/) · [Build B](https://am2290445.github.io/-is117-portfolio/build-b/) — Pages publication pending |
+| Project repository 3 — Portfolio (this project) | Repository, plan/setup, and two comparison builds | [Repository](https://github.com/am2290445/-is117-portfolio) · [Build A](https://am2290445.github.io/-is117-portfolio/build-a/) · [Build B](https://am2290445.github.io/-is117-portfolio/build-b/) — both live previews verified on Dec 2, 2026 |
 | Contact | Approved professional contact method, no invented address | GitHub and LinkedIn links are included in both builds |
 
 ## Brand, visual style and professional identity
@@ -72,22 +72,22 @@ This design will communicate professionalism, organization, and technical abilit
 - **Portfolio Content:** Include my academic projects, technical skills, education, and experience. Provide links to my GitHub projects so visitors can see the work I have completed.
 - **Honest Presentation:** Make sure all information accurately represents my background and abilities. Only include skills and experience I have actually gained through coursework, projects, or professional opportunities.
 
-## Verification plan (not yet performed)
+## Verification plan and current results
 | Planned check | Pass condition | Evidence location |
 |---|---|---|
 | Link audit | GitHub, LinkedIn, all 3 course project repositories and résumé open correct destinations | Record observed links, date, results in GitHub issue |
 | Content truth check | Every claimed experience/award/outcome is supported by résumé, repository or original evidence | Review issue and source link |
 | Mobile + keyboard | 375 px width readable, keyboard navigable, focus visible | Reviewer observations/screenshot after building |
-| Story acceptance | Reviewer can identify field and locate 3 project repo links within a short visit | Actual reviewer comment with outcome |
+| Story acceptance | Reviewer can identify field and locate 3 project repo links within a short visit | Actual reviewer comment with outcome; pending |
+| Live Build A/B pages | Both preview URLs render the submitted pages | Opened both links on Dec 2, 2026; updated content visible |
 
 ## Feedback → decision → revision → verification
 **Instructor feedback received:** The Elsewhere story gives a hiring manager something concrete to inspect; Tastee Cafe pointed to the Elsewhere repository. Replace it with the shared repository, add a link to Aryanna’s contribution, ask a peer to try the links on a phone, then resubmit the revised plan.
 
-**Response:** Both builds and the README now link to the shared Tastee Cafe repository and Aryanna’s verified merged PR #4. The builds label finished and planned work. The classmate phone comparison and live Pages checks are still pending; no results are claimed.  
+**Response:** Both builds and the README now link to the shared Tastee Cafe repository and Aryanna’s verified merged PR #4. The builds label finished and planned work. Both live Pages previews opened and showed the updated builds on Dec 2, 2026. The classmate phone comparison is still pending; no peer results are claimed.  
 For each incoming issue: record **implement / investigate / defer / decline** with reason → reference issue number in documentation/code commit → link change → record actual check → ask reviewer to retry → only close if resolved.
 
 ## Immediate open work
-- Enable and verify GitHub Pages for the two static comparison builds; record actual live-link results.
 - Ask a classmate to complete the same uncoached phone tasks in Build A and Build B: find both projects, Aryanna’s contribution, and résumé; open profiles and code. Record outcomes, obstacles, and preferred version.
 - Complete the reviewer retry and record its outcome; do not mark pending checks complete until observed.
 - Verify AI-assisted text and project claims against originals.
