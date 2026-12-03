@@ -1,23 +1,27 @@
-# Aryanna Mason - IS117 portfolio 
+# Aryanna Mason — IS117 portfolio
 
-Current milestone: Review 2 · Portfolio Plan (December 3, 2026)
+## Build A and Build B
 
-A planned, evidence-led personal portfolio for data analytics, software engineering, and systems internships. The site is not yet deployed; this repository currently documents the plan.
+- **Build A (project first):** [Open Build A](https://am2290445.github.io/-is117-portfolio/build-a/)
+- **Build B (story first):** [Open Build B](https://am2290445.github.io/-is117-portfolio/build-b/)
+- **Repository:** [am2290445/-is117-portfolio](https://github.com/am2290445/-is117-portfolio)
+- **Plan and setup:** [Portfolio plan](PLAN.md) · [Résumé](RESUME.md)
 
-**Planning record:** approaches, user stories, links, checks, and decisions
+Both pages are standalone HTML files in `build-a/index.html` and `build-b/index.html`; no packages are required. To preview locally, open either file in a browser or use VS Code Live Server. The links above require GitHub Pages to be enabled for this repository.
 
-[GitHub Profile](https://github.com/am2290445)· [LinkedIn](www.linkedin.com/in/aryanna-mason)
+## Projects, my work, and AI assistance
 
-* **Project 1:** [Elsewhere T-shirt brand studio](https://github.com/am2290445/is117-brand-studio)
-* **Project 2:** [Tastee Cafe group business](https://github.com/mishkhurshid/is117-group-business)
-* **Project 3:** Portfolio — *this repository*
-  * **Build A:** [Website preview](https://am2290445.github.io/-is117-portfolio/build-a/)
-  * **Build B:** [Website preview](https://am2290445.github.io/-is117-portfolio/build-b/)
-  * GitHub Pages must be enabled and published for these links to become live.
+- **Elsewhere — individual project:** I developed the brand identity and website. The [project repository](https://github.com/am2290445/is117-brand-studio) contains the code and project documentation. Core pages and demo shopping interactions are built; final review and publishing are still pending.
+- **Tastee Cafe — group project (in progress):** The [shared team repository](https://github.com/mishkhurshid/is117-group-business) is the current project. My contribution was verifying the original Dunkin and Gregorys pages and adding dated findings, merged in [PR #4](https://github.com/mishkhurshid/is117-group-business/pull/4). See the [team contribution record](https://github.com/mishkhurshid/is117-group-business/blob/main/docs/team-and-review.md) and [research](https://github.com/mishkhurshid/is117-group-business/blob/main/docs/research.md). Peer retry and mobile checks remain open.
+- **AI use:** AI helped me organize and draft planning/code. I reviewed and revised the output and checked project claims against the linked source records.
 
- 
-**Open:** Deployed portfolio site not yet available; peer review and retest pending. No feedback or completed usability checks are claimed. Public résumé is available with personal phone and email removed.
+## Current check record and version choice
 
----
-**AI disclosure:** AI assisted with drafting the planning record and repository setup; the student must review decisions and verify claims.</sub>*
-Use code with caution.
+I prefer **Build A’s project-first approach** because it puts project evidence first. This is my design choice, not a result from peer testing.
+
+- Repository, contribution, and résumé destinations are linked above and from the pages.
+- **Live page check:** pending GitHub Pages setup and publication.
+- **Uncoached classmate check on a phone:** pending. Ask a classmate to find both projects, my Tastee Cafe contribution, and my résumé; open my GitHub and LinkedIn profiles and the project code; then complete the same tasks in Build A and Build B. Record what they found, any obstacles, and which version they preferred. Do not coach them.
+- No peer results or completed phone checks are claimed yet.
+
+**Privacy:** Keep the career reflection in Canvas; this public record links to project evidence only.
