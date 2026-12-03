@@ -3,11 +3,11 @@
 ## Build A and Build B
 
 - **Build A (neutral, editorial, project-first):** [Open Build A](https://am2290445.github.io/-is117-portfolio/build-a/)
-- **Build B (bright, colorful, story-led):** [Open Build B](https://am2290445.github.io/-is117-portfolio/build-b/)
+- **Build B (navy, soft red, and warm neutral):** [Open Build B](https://am2290445.github.io/-is117-portfolio/build-b/)
 - **Repository and setup:** [am2290445/-is117-portfolio](https://github.com/am2290445/-is117-portfolio) · [Portfolio plan](PLAN.md)
 - **Résumé:** [Open résumé](RESUME.md)
 
-The home pages show brief project synopses only. Each project’s full story and editorial photo are on a separate page. Both builds present the same portfolio facts in different layouts, colors, wording, and photos. They are static HTML pages; no packages are needed. Preview locally by opening either build’s `index.html` or using VS Code Live Server. GitHub Pages is enabled from the main branch at the repository root.
+Each homepage shows editorial photos for both projects. Expand a project title to see its synopsis and link to its separate full article. Other sections open from their headings. Build A uses quiet green and neutral tones; Build B pairs navy and black with a soft red and warm neutral. Both builds present the same portfolio facts in different layouts, wording, and photos. They are static HTML pages; no packages are needed. Preview locally by opening either build’s `index.html` or using VS Code Live Server. GitHub Pages is enabled from the main branch at the repository root.
 
 ## Project work, status, and AI assistance
 
