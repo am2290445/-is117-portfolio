@@ -1,5 +1,5 @@
 # Aryanna Mason
-New Jersey | [LinkedIn](www.linkedin.com/in/aryanna-mason) | [GitHub](https://github.com/am2290445)
+New Jersey | [LinkedIn](https://www.linkedin.com/in/aryanna-mason/) | [GitHub](https://github.com/am2290445)
 
 ## Professional summary
 I am passionate about using technology, data, and information systems to solve problems, improve business operations, 
