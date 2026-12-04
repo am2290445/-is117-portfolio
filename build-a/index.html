@@ -3,75 +3,34 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Aryanna Mason's IS117 portfolio, Build A.">
+  <meta name="description" content="Aryanna Mason — IS117 Build A portfolio.">
   <title>Aryanna Mason — IS117 Build A</title>
   <style>
-    :root{--paper:#f4f3ef;--surface:#ebeae4;--ink:#282b27;--muted:#686d64;--line:#d6d8cf;--sage:#62715b;--sage-light:#e2e6dc;--white:#fbfaf7}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 Arial,sans-serif}a{color:inherit}.shell{width:min(1120px,calc(100% - 44px));margin:auto}
-    .bar{border-bottom:1px solid var(--line)}.nav{min-height:72px;display:flex;justify-content:space-between;align-items:center;gap:20px}.brand{text-decoration:none;font-weight:700;letter-spacing:.02em}.navlinks{display:flex;gap:22px;flex-wrap:wrap}.navlinks a{color:var(--muted);font-size:.9rem;text-decoration:none}.navlinks a:hover,.foot a:hover{color:var(--sage)}
-    .masthead{padding:64px 0 38px;border-bottom:1px solid var(--line)}.mast-meta{display:flex;align-items:center;gap:12px;color:var(--sage);font-size:.75rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase}.mast-meta:before{content:"";width:26px;height:1px;background:var(--sage)}
-    h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:400;letter-spacing:-.04em;line-height:1.08}h1{font-size:clamp(3.7rem,9vw,7.5rem);margin:12px 0 0}h2{font-size:clamp(2rem,4vw,3rem);margin:0}
-    .photo-strip{display:grid;grid-template-columns:1fr 1fr;gap:18px;padding:30px 0 44px;border-bottom:1px solid var(--line)}.photo-project{min-width:0}.photo-pair{display:grid;grid-template-columns:1.4fr .7fr;gap:9px;height:clamp(150px,24vw,270px)}.photo-pair img{display:block;width:100%;height:100%;object-fit:cover;background:var(--surface)}.photo-pair img:last-child{object-position:center}
-    .photo-caption{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding-top:10px}.photo-caption strong{font:1.16rem Georgia,serif}.photo-caption span{font-size:.72rem;color:var(--muted);letter-spacing:.1em;text-transform:uppercase}
-    .content{padding:42px 0 22px}.section-title{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:18px 0;border-top:1px solid var(--line)}.section-title small{color:var(--muted);font-size:.75rem;letter-spacing:.12em;text-transform:uppercase}
-    .project{margin:14px 0 20px;padding:16px 18px;border:1px solid var(--line);background:var(--white)}
-    .project-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px}.project h3{font-size:clamp(1.3rem,2.8vw,2rem);margin:0}.project h3 a{text-decoration:none}.project h3 a:hover{color:var(--sage)}
-    .project-copy{padding-top:7px;max-width:780px;color:var(--muted)}.project-copy p{margin:4px 0 13px}.project-link{display:inline-block;color:var(--sage);font-weight:700;text-decoration:none;border-bottom:1px solid var(--sage);padding-bottom:2px}
-    .section-copy{padding:0 0 25px;max-width:900px}.section-copy p{margin:0 0 13px;color:var(--muted)}.subheading{font:1.55rem Georgia,serif;margin:2px 0 9px}.education{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:10px 0 20px}.school{padding:17px;background:var(--white);border:1px solid var(--line)}.school h3{font:700 1rem Arial,sans-serif;letter-spacing:0;margin:0 0 6px}.school p{font-size:.92rem;margin:3px 0}.skill-list{display:flex;flex-wrap:wrap;gap:8px}.skill-list span{border:1px solid var(--line);border-radius:99px;padding:5px 10px;color:var(--muted);font-size:.86rem}
-    .contact-links{display:flex;gap:10px 22px;flex-wrap:wrap}.contact-links a{color:var(--sage);font-weight:700;text-decoration:none;border-bottom:1px solid var(--sage)}
-    .foot{padding:24px 0 35px;color:var(--muted);display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.9rem}.foot a{text-decoration:none}
-    @media(max-width:700px){.shell{width:calc(100% - 30px)}.nav{align-items:flex-start;flex-direction:column;padding:14px 0}.navlinks{gap:10px 16px}.masthead{padding:45px 0 28px}.photo-strip{grid-template-columns:1fr;gap:22px;padding:22px 0 32px}.photo-pair{height:210px}.education{grid-template-columns:1fr}.section-title{align-items:flex-start;flex-direction:column;gap:4px}.project-head{align-items:flex-start;flex-direction:column}}
+    :root{--paper:#f3f2ed;--white:#fbfaf7;--surface:#e9e9e2;--ink:#292d28;--muted:#687066;--line:#d4d8cf;--green:#53644f;--green-pale:#e1e7dd;--serif:Georgia,"Times New Roman",serif}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 Arial,sans-serif}a{color:inherit}a:focus-visible,button:focus-visible{outline:3px solid #9cae90;outline-offset:3px}.shell{width:min(1120px,calc(100% - 44px));margin:auto}
+    .topbar{border-bottom:1px solid var(--line)}.nav{min-height:72px;display:flex;justify-content:space-between;align-items:center;gap:20px}.brand{text-decoration:none;font-weight:700;letter-spacing:.04em}.navlinks{display:flex;gap:22px;flex-wrap:wrap}.navlinks a{color:var(--muted);font-size:.9rem;text-decoration:none}.navlinks a:hover,.footer a:hover{color:var(--green)}
+    .hero{padding:76px 0 45px;border-bottom:1px solid var(--line)}.eyebrow{color:var(--green);font-size:.74rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase}.hero h1{font:400 clamp(3.5rem,9vw,7.4rem)/.98 var(--serif);letter-spacing:-.065em;margin:14px 0 0}.hero-note{margin:17px 0 0;color:var(--muted);max-width:560px}
+    .section{padding:48px 0 18px}.section-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:0 0 16px;border-bottom:1px solid var(--line);margin-bottom:22px}.section-head h2{font:400 clamp(2rem,4vw,3rem)/1.05 var(--serif);letter-spacing:-.04em;margin:0}.section-number{color:var(--green);font-size:.7rem;letter-spacing:.13em;font-weight:700;text-transform:uppercase}
+    .topic{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,.88fr);gap:34px;align-items:center}.topic.reverse{grid-template-columns:minmax(280px,.88fr) minmax(0,1fr)}.topic.reverse .topic-photo{order:0}.topic-copy{max-width:650px}.topic-copy p{color:var(--muted);margin:8px 0 0}.tagline{font:400 clamp(1.45rem,2.7vw,2.1rem)/1.2 var(--serif);margin:0 0 10px}.topic-photo{display:block;width:100%;height:clamp(220px,29vw,340px);object-fit:cover;background:var(--surface);filter:saturate(.72) contrast(.97);border:1px solid var(--line)}
+    .projects{display:grid;gap:18px}.project{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(280px,.98fr);align-items:stretch;background:var(--white);border:1px solid var(--line)}.project-copy{padding:clamp(20px,4vw,38px);display:flex;flex-direction:column;justify-content:center}.project-type{color:var(--green);font-size:.7rem;letter-spacing:.15em;text-transform:uppercase;font-weight:700}.project h3{font:400 clamp(1.7rem,3.3vw,2.6rem)/1.1 var(--serif);letter-spacing:-.04em;margin:10px 0}.project h3 a{text-decoration:none;border-bottom:1px solid transparent}.project h3 a:hover{border-color:var(--green)}.project-copy p{color:var(--muted);margin:0 0 18px}.project-photo{display:block;width:100%;height:100%;min-height:270px;object-fit:cover;background:var(--surface);filter:saturate(.72) contrast(.97)}.project-links{display:flex;flex-wrap:wrap;gap:10px 20px}.project-links a{color:var(--green);font-weight:700;text-decoration:none;border-bottom:1px solid var(--green);padding-bottom:2px;font-size:.92rem}
+    .background-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:15px 0 23px}.school{padding:18px;background:var(--white);border:1px solid var(--line)}.school h3{font-size:1rem;margin:0 0 7px}.school p{font-size:.93rem;color:var(--muted);margin:3px 0}.minor-title{font:400 1.45rem var(--serif);margin:20px 0 10px}.skills{display:flex;flex-wrap:wrap;gap:8px}.skills span{border:1px solid var(--line);border-radius:99px;color:var(--muted);padding:5px 11px;font-size:.86rem;background:var(--white)}
+    .contact-row{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}.contact-row p{margin:0;color:var(--muted)}.contact-links{display:flex;gap:10px 20px;flex-wrap:wrap}.contact-links a{color:var(--green);font-weight:700;text-decoration:none;border-bottom:1px solid var(--green);padding-bottom:2px}.footer{padding:32px 0 38px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:var(--muted);font-size:.88rem}.footer a{text-decoration:none}
+    @media(max-width:720px){.shell{width:calc(100% - 30px)}.nav{align-items:flex-start;flex-direction:column;padding:14px 0}.navlinks{gap:10px 16px}.hero{padding:52px 0 34px}.section{padding:36px 0 12px}.topic,.topic.reverse,.project{grid-template-columns:1fr;gap:0}.topic-photo{height:230px;margin-top:18px}.topic.reverse .topic-photo{order:0}.project-photo{height:235px;min-height:0;grid-row:1}.project-copy{padding:22px}.background-grid{grid-template-columns:1fr}.section-head{align-items:flex-start;flex-direction:column;gap:4px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
   </style>
 </head>
 <body>
-  <header class="bar">
-    <div class="shell nav">
-      <a class="brand" href="index.html">IS117 Build A</a>
-      <nav class="navlinks" aria-label="Main navigation">
-        <a href="#projects">Projects</a><a href="#about">About Me</a><a href="#background">My background</a><a href="#contact">Contact</a>
-      </nav>
-    </div>
-  </header>
+  <header class="topbar"><div class="shell nav"><a class="brand" href="index.html">Aryanna Mason</a><nav class="navlinks" aria-label="Main navigation"><a href="#projects">Projects</a><a href="#about">About Me</a><a href="#background">My Background</a><a href="#contact">Contact</a></nav></div></header>
   <main class="shell">
-    <section class="masthead" aria-labelledby="name">
-      <div class="mast-meta">IS117 Build A</div>
-      <h1 id="name">Aryanna Mason</h1>
-    </section>
-    <div class="photo-strip" aria-label="Editorial project photographs">
-      <article class="photo-project">
-        <div class="photo-pair">
-          <img src="../assets/elsewhere-a.png" alt="Unbranded white cotton T-shirt arranged on a soft neutral studio surface">
-          <img src="../assets/elsewhere-a-detail.jpg" alt="Folded white cotton T-shirt and fabric details on warm stone">
-        </div>
-        <div class="photo-caption"><strong>Elsewhere</strong><span>Brand · web</span></div>
-      </article>
-      <article class="photo-project">
-        <div class="photo-pair">
-          <img src="../assets/tastee-a.png" alt="Coffee and pastry still life for the Tastee Cafe concept">
-          <img src="../assets/tastee-a-detail.jpg" alt="Coffee, pastry, and notebook on a softly lit café table">
-        </div>
-        <div class="photo-caption"><strong>Tastee Cafe</strong><span>Team · research</span></div>
-      </article>
-    </div>
-    <section class="content" id="projects" aria-labelledby="projects-title">
-      <div class="section-title"><h2 id="projects-title">Selected work</h2></div>
-      <article class="project"><div class="project-head"><h3><a href="elsewhere.html">Elsewhere — T-Shirt Brand Studio</a></h3></div><div class="project-copy"><p>An individual fashion-brand and website project. I developed the identity and contributed to the product display and demo shopping interactions.</p><a class="project-link" href="elsewhere.html">Open the full article →</a></div></article>
-      <article class="project"><div class="project-head"><h3><a href="tastee.html">Tastee Cafe</a></h3></div><div class="project-copy"><p>A proposed student-oriented café concept created with a team. My documented contribution is source verification and research.</p><a class="project-link" href="tastee.html">Open the full article →</a></div></article>
-    </section>
-    <section class="content" id="about"><div class="section-title"><h2>About Me</h2></div><div class="section-copy"><h3 class="subheading">Clear thinking. Useful digital work.</h3><p>I’m Aryanna, a Business and Information Systems student at NJIT. I bring business questions and technology together through research, design, and web projects.</p></div></section>
-    <section class="content" id="background">
-      <div class="section-title"><h2>My background</h2></div><div class="section-copy">
-        <h2 class="subheading">Studies</h2>
-        <div class="education">
-          <article class="school"><h3>New Jersey Institute of Technology</h3><p>B.S. Business and Information Systems</p><p>Expected graduation: May 2028</p></article>
-          <article class="school"><h3>Mercer County Community College</h3><p>Associate Degree in Business Administration</p><p>Completed: August 2026</p></article>
-        </div>
-        <h2 class="subheading">Tools I’m learning</h2>
-        <div class="skill-list"><span>Python</span><span>JavaScript (Basic)</span><span>HTML &amp; CSS</span><span>Responsive web design</span><span>Git &amp; GitHub</span><span>VS Code</span><span>Node.js</span><span>Database concepts</span><span>Data management</span><span>Systems analysis</span></div>
-      </div></div>
-    </section>
-    <section class="content" id="contact"><div class="section-title"><h2>Contact &amp; profiles</h2></div><div class="section-copy"><p>Explore my résumé, professional profile, and code.</p><div class="contact-links"><a href="https://github.com/am2290445/-is117-portfolio/blob/main/RESUME.md">Résumé</a><a href="https://www.linkedin.com/in/aryanna-mason">LinkedIn</a><a href="https://github.com/am2290445">GitHub</a></div></div></section>
+    <header class="hero"><div class="eyebrow">IS117 Build A</div><h1>Aryanna Mason</h1><p class="hero-note">Business and Information Systems student connecting research, design, and technology through useful digital work.</p></header>
+    <section class="section" id="projects" aria-labelledby="projects-title"><div class="section-head"><h2 id="projects-title">Selected Projects</h2><span class="section-number">01 / Selected work</span></div><div class="projects">
+      <article class="project"><div class="project-copy"><div class="project-type">Individual · Brand and Web</div><h3><a href="elsewhere.html">Elsewhere — T-Shirt Brand Studio</a></h3><p>An individual fashion-brand and website project. I developed the identity and contributed to the product display and demo shopping interactions.</p><div class="project-links"><a href="elsewhere.html">Open the full article →</a><a href="https://github.com/am2290445/is117-brand-studio">Explore project code</a></div></div><img class="project-photo" src="../assets/elsewhere-a.png" alt="Unbranded white cotton T-shirt arranged on a quiet neutral studio surface"></article>
+      <article class="project"><div class="project-copy"><div class="project-type">Team Project · Research</div><h3><a href="tastee.html">Tastee Cafe</a></h3><p>A student-oriented café concept developed with a team. My contribution is source verification and documented research.</p><div class="project-links"><a href="tastee.html">Open the full article →</a><a href="https://github.com/mishkhurshid/is117-group-business">Open shared project</a><a href="https://github.com/mishkhurshid/is117-group-business/pull/4">My contribution</a></div></div><img class="project-photo" src="../assets/tastee-a.png" alt="Coffee, pastry, and notebook in a softly lit café still life"></article>
+    </div></section>
+    <section class="section" id="background" aria-labelledby="background-title"><div class="section-head"><h2 id="background-title">My Background</h2><span class="section-number">02 / Education and skills</span></div><div class="topic reverse"><div class="topic-copy"><h3 class="tagline">Learning across business and technology.</h3><div class="background-grid"><article class="school"><h3>New Jersey Institute of Technology</h3><p>B.S. Business and Information Systems</p><p>Expected graduation: May 2028</p></article><article class="school"><h3>Mercer County Community College</h3><p>A.S. Business Information - Global Studies</p><p>Completed: August 2026</p></article></div><h3 class="minor-title">Skills</h3><div class="skills"><span>Python</span><span>JavaScript (Basic)</span><span>HTML</span><span>CSS</span><span>Responsive Web Design</span><span>Database Concepts</span><span>Data Organization</span><span>Git</span><span>GitHub</span><span>Visual Studio Code</span><span>Node.js</span><span>npm</span><span>Systems Analysis</span><span>Problem-Solving</span><span>Microsoft Word</span><span>Microsoft Excel</span><span>Microsoft PowerPoint</span></div><h3 class="minor-title">Areas of Interest</h3><div class="skills"><span>Artificial Intelligence</span><span>Data Engineering</span><span>Business Intelligence</span><span>Information Systems Management</span><span>Database Management</span></div></div></div><img class="topic-photo" src="../assets/tastee-a-detail.jpg" alt="Notebook, pencil, coffee, and pastry arranged as a student work still life"></div></section>
+    <section class="section" id="about" aria-labelledby="about-title"><div class="section-head"><h2 id="about-title">About Me</h2><span class="section-number">03 / About</span></div><div class="topic"><div class="topic-copy"><h3 class="tagline">Clear thinking. Useful digital work.</h3><p>I’m Aryanna, a Business and Information Systems student at NJIT. I bring business questions and technology together through research, design, and web projects.</p></div><img class="topic-photo" src="../assets/elsewhere-a-detail.jpg" alt="Folded plain cotton T-shirt with a simple fabric tag, styled without a model"></div></section>
+    <section class="section" id="contact" aria-labelledby="contact-title"><div class="section-head"><h2 id="contact-title">Contact &amp; Profiles</h2><span class="section-number">04 / Find me online</span></div><div class="contact-row"><p>Explore my résumé, professional profile, and code.</p><div class="contact-links"><a href="https://github.com/am2290445/-is117-portfolio/blob/main/RESUME.md">Résumé</a><a href="https://www.linkedin.com/in/aryanna-mason/">LinkedIn</a><a href="https://github.com/am2290445">GitHub</a><a href="https://github.com/am2290445/-is117-portfolio">Portfolio repository</a></div></div></section>
   </main>
-  <footer class="shell foot"><span>© 2026 Aryanna Mason · IS117 Build A</span><a href="../build-b/">Explore Build B →</a></footer>
+  <footer class="shell footer"><span>© 2026 Aryanna Mason · IS117 Build A</span><a href="../build-b/">Compare Build B →</a></footer>
 </body>
 </html>
