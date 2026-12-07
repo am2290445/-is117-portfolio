@@ -2,8 +2,8 @@
 
 ## Build A and Build B
 
-- **Build A (neutral, editorial, project-first):** [Open Build A](https://am2290445.github.io/-is117-portfolio/build-a/)
-- **Build B (navy, soft red, and warm neutral):** [Open Build B](https://am2290445.github.io/-is117-portfolio/build-b/)
+- **Build A (Modernist, neutral editorial, project-first):** [Open Build A](https://am2290445.github.io/-is117-portfolio/build-a/)
+- **Build B (Postmodernist, expressive color and asymmetry):** [Open Build B](https://am2290445.github.io/-is117-portfolio/build-b/)
 - **Repository and setup:** [am2290445/-is117-portfolio](https://github.com/am2290445/-is117-portfolio) · [Portfolio plan](PLAN.md)
 - **Résumé:** [Open résumé](RESUME.md)
 - **Profiles:** [LinkedIn](https://www.linkedin.com/in/aryanna-mason/) · [GitHub](https://github.com/am2290445)
@@ -11,7 +11,7 @@
 
 **Target role:** Data Engineering Intern. This is the role the reviewer should be able to name after viewing either build.
 
-Both are complete, responsive portfolio sites with About Me, Projects, My Background, and Contact sections. Build A uses the project-first order; Build B uses the story-first order, placing background and interests before project details. Editorial still-life photos with no people sit beside related content: T-shirt imagery with Elsewhere, café imagery with Tastee Cafe, and work-study still lifes beside the introduction and background. Each project title and article link opens a separate full story. Build A uses quiet green and neutral tones with restrained photography; Build B pairs navy, black, and soft red with warmer, bolder blocks. Both builds present the same portfolio facts, education, résumé skills, career interests, project code, profiles, and portfolio repository in distinct layouts and with different project photos. They are static HTML pages; no packages are needed. Preview locally by opening either build’s index.html or using VS Code Live Server. GitHub Pages serves the main branch from the repository root.
+Both are complete, responsive portfolio sites with About Me, Projects, My Background, and Contact sections. Build A uses a Modernist, project-first layout with quiet green and neutral tones. Build B is the Postmodernist version, with expressive color blocks, asymmetry, and bold type. Under Projects, a separate Project Articles area links to the full Elsewhere and Tastee Cafe stories. No-people editorial still-life photos match each project. Both builds link to the résumé, profiles, and all three repositories. They are static HTML pages; no packages are needed. Preview locally by opening either build’s index.html or using VS Code Live Server. GitHub Pages serves the main branch from the repository root.
 
 ## Project work, status, and AI assistance
 
