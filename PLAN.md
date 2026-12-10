@@ -1,60 +1,67 @@
 # IS117 Portfolio Plan — Build A and Build B
 
-**Owner:** Aryanna Mason (@am2290445)  
-**Revised:** December 6, 2026  
-**Target role:** Data Engineering Intern  
-**Status:** Both static portfolio builds are live on GitHub Pages. The classmate comparison, feedback-based change, and retry are pending. No peer results are claimed.  
-**Career reflection:** Kept private in Canvas.
+**Student:** Aryanna Mason (@am2290445)  
+**Course:** IS117  
+**Updated:** December 9, 2026  
+**Status:** Both portfolio builds are published. The real peer comparison, feedback-based improvement, and retry still need to happen. Results are intentionally left pending.  
+**Career reflection:** Keep the private reflection in Canvas.
 
-## Goal and audience
-The primary audience is a recruiter or internship hiring manager. The portfolio should make my background, target role, project work, specific group contribution, résumé, profiles, and project code easy to find.
+## Customer, goal, and finish
 
-## Compare the layouts
-- **Build A — project-first:** Neutral green and warm tones. Opens with a concise introduction and makes the case studies easy to reach. I currently prefer this layout because it surfaces evidence early; this is my design choice, not a classmate-test result.
-- **Build B — story-first:** Navy, soft red, and warm neutrals. Gives more personal background before the project stories.
+The customer is a recruiter or internship/entry-level hiring manager. They want to quickly understand who I am, what I study, and what I have made. By the end, they can see my NJIT education, open the Elsewhere T-shirt case study and its project repository, optionally follow the smaller Tastee Cafe research link, and reach my résumé and professional profiles.
 
-Both are responsive static HTML/CSS/JavaScript websites. No package installation is required. GitHub Pages publishes the repository’s main branch from the root. To preview locally, open either build’s index.html or use VS Code Live Server.
+## Two layout options
 
-**Live builds:** [Build A](https://am2290445.github.io/-is117-portfolio/build-a/) · [Build B](https://am2290445.github.io/-is117-portfolio/build-b/)  
-**One direct link for the Canvas Improve record:** [Open Build A](https://am2290445.github.io/-is117-portfolio/build-a/)  
-**Portfolio source and setup:** [Repository](https://github.com/am2290445/-is117-portfolio) · [Résumé](RESUME.md)
+Both versions use the same information, main project, sage-green direction, section order, and small Tastee Cafe link. Build A uses a quiet editorial layout with serif headings and open spacing. Build B uses larger uppercase type, warm accents, and bolder shapes. The comparison question is which opening layout helps a classmate understand the portfolio and reach the main case study more easily. This is a design question; no preference result is claimed before the peer task.
 
-## User stories and checks
-1. **Background:** As a recruiter, I want to understand my education and career interests so I can assess fit for an internship. **Check:** The About and background sections identify my NJIT Business and Information Systems studies, target role, and relevant interests.
-2. **Individual case study:** As a hiring manager, I want to understand the Elsewhere T-shirt brand work and inspect its source. **Check:** Its synopsis and full article explain my brand and website contributions and link to the T-shirt repository.
-3. **Group case study:** As a hiring manager, I want to identify my part in Tastee Cafe and distinguish it from team work. **Check:** The story identifies my source verification and research contribution, links to merged PR #4, and points to the shared group repository. The group project is still in progress.
-4. **Professional information:** As a recruiter, I want to open my résumé and profiles. **Check:** The résumé, real LinkedIn profile, and GitHub profile links open.
-5. **Phone and keyboard use:** As a visitor, I want to navigate on a phone or with a keyboard. **Check:** At about 375 px wide there is no horizontal scrolling; navigation, text, images, and links remain usable; Tab/Shift+Tab follows a logical order and focus is visible.
+**Tools:** HTML and CSS for pages and responsive styling; native HTML disclosure controls for expandable skill categories; GitHub Pages for publishing; VS Code for editing. The portfolio has no account, checkout, order form, or data-saving feature.
 
-## Work, roles, and source links
-- **Elsewhere — individual T-shirt project:** **Finished:** I developed the brand identity and contributed to the website, including the product display and demo shopping interactions. **Planned:** Final repository review and publishing. [T-shirt project source and setup](https://github.com/am2290445/is117-tshirtbrand).
-- **Tastee Cafe — group project, in progress:** **Finished:** I checked official Dunkin and Gregorys information and added dated research findings merged in [PR #4](https://github.com/mishkhurshid/is117-group-business/pull/4). **Planned:** Peer retry and mobile/source-link checks. The concept is team work; my contribution is source verification and research. [Shared repository](https://github.com/mishkhurshid/is117-group-business) · [Team contribution record](https://github.com/mishkhurshid/is117-group-business/blob/main/docs/team-and-review.md) · [Research notes](https://github.com/mishkhurshid/is117-group-business/blob/main/docs/research.md).
-- **Portfolio:** [Repository](https://github.com/am2290445/-is117-portfolio), [Build A](https://am2290445.github.io/-is117-portfolio/build-a/), and [Build B](https://am2290445.github.io/-is117-portfolio/build-b/).
-- **Profiles and résumé:** [LinkedIn](https://www.linkedin.com/in/aryanna-mason/) · [GitHub](https://github.com/am2290445) · [Résumé](RESUME.md).
+## User stories
 
-## What I built and AI assistance
-I built and revised the portfolio pages and project narratives, selected the layout and content, and linked the project evidence. AI helped organize planning and draft or troubleshoot code. I reviewed and revised AI-assisted material and will verify all claims against the linked sources.
+1. **Understand the person:** As a recruiter, I open the site, read the overview, and select Education. **Expected result:** I can identify Aryanna as a Business and Information Systems student at NJIT and see her degree.
+2. **Explore the main project:** As a reviewer, I select Projects, open Elsewhere details, then visit the source repository. **Expected result:** I can understand the brand research and demo storefront; the page makes clear that the bag is not a real purchase.
+3. **Find a skill:** As a recruiter, I open Skills and select a category such as Programming and Web. **Expected result:** The category begins collapsed, reveals its list when selected, and can be collapsed again by keyboard or pointer.
+4. **Find contact information:** As a recruiter, I choose Contact and open the résumé or a profile. **Expected result:** The selected public résumé or profile opens.
+5. **See supporting research:** As a reader, I follow the small Tastee Cafe link and open the shared research record. **Expected result:** I can see it is team research and distinguish observations from untested design assumptions.
 
-## Review checklist and evidence
-The instructor feedback credited the clear Elsewhere story, the specific Tastee contribution, résumé, profiles, and repositories. The remaining deduction was for missing comparative results from the same find-and-open task in both layouts. A general note that pages opened did not replace separate A/B results. The classmate response is still pending; I will not invent it.
+## Work and review assignments
 
-Ask a classmate to complete the task without coaching: name my target role; find both case studies; identify my Tastee contribution; find my résumé; open both profiles; and locate/open the T-shirt, Tastee Cafe, and portfolio repositories. Have them repeat the identical task in the other build, then swap roles. Record actual results:
+The portfolio is an individual project. Aryanna owns the design direction, implementation, project writing, and publishing. Each assignment task needs a different reviewer; the real peer’s name and GitHub username are still **to be added** after that person agrees and gives feedback. Do not present a roleplay as peer testing or claim another person’s contribution without their confirmation.
 
-| Same task | Build A result | Build B result |
-|---|---|---|
-| Named the target role | Pending | Pending |
-| Found Elsewhere and Tastee Cafe | Pending | Pending |
-| Identified my Tastee contribution and opened evidence/code | Pending | Pending |
-| Found and opened my résumé | Pending | Pending |
-| Opened LinkedIn and GitHub profiles | Pending | Pending |
-| Located all three repositories | Pending | Pending |
-| Time, confusion, or obstacles | Pending | Pending |
-| Preferred layout and reason | Pending | Pending |
+| Work | Owner | Reviewer | Status |
+|---|---|---|---|
+| Visual design and two layout comparison | Aryanna Mason (@am2290445) | [Add real peer name and GitHub username] | Builds published; peer comparison pending |
+| HTML/CSS pages and navigation | Aryanna Mason (@am2290445) | [Add a different real reviewer] | Updated in repository |
+| Keyboard, phone, links, and content check | Aryanna Mason (@am2290445) | [Add a different real reviewer] | Planned; record actual results |
 
-**Meaningful change based on the peer review:** Pending actual feedback. **Repeat of the same task after the change:** Pending. Record the feedback, change, and retry result in [peer review issue #1](https://github.com/am2290445/-is117-portfolio/issues/1); only report what the classmate actually did.
+**Peer task to run without coaching:** Ask a classmate to explain the customer’s goal in their own words, then have them open both builds and do the same task: find Aryanna’s education, open the Elsewhere case study and repository, reveal a skill category, and find the résumé. Record where they pause or get stuck. Repeat the identical task in the other build without hints. Add the peer’s actual feedback and retry to [issue #1](https://github.com/am2290445/-is117-portfolio/issues/1). The peer test and feedback change are still pending.
 
-## React documentary connection
-A component is a reusable piece of a page. The two project cards use a similar pattern—title, summary, story link, and source links—so a React version could render both with one reusable ProjectCard component and different project details. State is information that changes while someone uses a page. In a future React version, a selected project or chosen size in the T-shirt shop could be state. These portfolio builds are static HTML/CSS/JavaScript, not React: clicking Build A or Build B navigates to another page and is not React state. Git stores committed source files; it does not store a visitor’s current browser selection.
+## Review and accessibility plan
 
-## Privacy, measurement, and final audit
-The public portfolio has no contact form, account, analytics cookie, or visitor-data collection. Keep the career reflection in Canvas and use only the redacted public résumé. A planned measure is whether a classmate can find my contribution and open its code within 60 seconds; use a phone stopwatch and anonymous notes, with no actual result claimed until performed. Before submission, check every link, both layouts on a phone and keyboard, image alt text, dates, and claims. Keep group work labeled in progress, then update these same case-study links when the team finishes.
+- **Keyboard:** Use Tab and Shift+Tab through navigation and links. Open/close each skill category with keyboard controls; confirm focus is visible and order makes sense.
+- **Phone:** Check both builds at about 375 px wide. Confirm no sideways scrolling, readable text, working menus/links, and useful image descriptions.
+- **Privacy:** There is no form or visitor tracking. Do not collect peer names in public notes without permission; use anonymous task notes. Keep the private career reflection in Canvas and use only the intended public résumé.
+- **Measurement:** Measure whether the peer finds and opens the Elsewhere case study within 60 seconds. Use a phone stopwatch and anonymous notes. This is only a planned measure until a real session happens.
+- **AI review:** Use AI to review one research claim or plan decision at a time. Check suggestions against the cited project files, revise them in my own words, and decide what to keep before requesting code. I remain responsible for the final content.
+
+## Project evidence and classwork links
+
+- **Portfolio repository:** [am2290445/-is117-portfolio](https://github.com/am2290445/-is117-portfolio)
+- **Build A:** [Published site](https://am2290445.github.io/-is117-portfolio/build-a/)
+- **Build B:** [Published site](https://am2290445.github.io/-is117-portfolio/build-b/)
+- **Main Elsewhere project:** [Case study A](https://am2290445.github.io/-is117-portfolio/build-a/elsewhere.html) · [Case study B](https://am2290445.github.io/-is117-portfolio/build-b/elsewhere.html) · [T-shirt repo](https://github.com/am2290445/is117-tshirtbrand)
+- **Supporting Tastee Cafe research:** [Group repository](https://github.com/am2290445/group-project) · [RESEARCH.md](https://github.com/am2290445/group-project/blob/main/RESEARCH.md) · [Build A article](https://am2290445.github.io/-is117-portfolio/build-a/tastee.html)
+- **Résumé and profiles:** [Résumé](RESUME.md) · [LinkedIn](https://www.linkedin.com/in/aryanna-mason/) · [GitHub](https://github.com/am2290445)
+
+Tastee Cafe is a group concept. The research reviews Dunkin’, Starbucks, and Hamilatte; it does not demonstrate customer preference. Build A and Build B test alternative first-screen presentations for the concept. Menu, hours, prices, and other unconfirmed business details must remain labeled as proposed until the team confirms them. Use the group repository’s team record for individual names and contributions; leave it open for the team to complete.
+
+## Remaining classwork
+
+- [ ] Add the real peer’s name and GitHub username after the review is completed.
+- [ ] Record the same uncoached customer task results for A and B.
+- [ ] Choose a launch version based on the recorded evidence and state why.
+- [ ] Make at least one meaningful change based on real feedback and record the peer’s retry.
+- [ ] Add each teammate’s confirmed name, username, and contribution to the shared project record.
+- [ ] Recheck the live links, keyboard navigation, phone layout, image descriptions, and wording before submission.
+
+Do not mark any pending classmate activity complete until it has actually happened.
