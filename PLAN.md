@@ -50,7 +50,7 @@ The portfolio is an individual project. Aryanna owns the design direction, imple
 - **Build A:** [Published site](https://am2290445.github.io/-is117-portfolio/build-a/)
 - **Build B:** [Published site](https://am2290445.github.io/-is117-portfolio/build-b/)
 - **Main Elsewhere project:** [Case study A](https://am2290445.github.io/-is117-portfolio/build-a/elsewhere.html) · [Case study B](https://am2290445.github.io/-is117-portfolio/build-b/elsewhere.html) · [T-shirt repo](https://github.com/am2290445/is117-tshirtbrand)
-- **Supporting Tastee Cafe research:** [Group repository](https://github.com/am2290445/group-project) · [RESEARCH.md](https://github.com/am2290445/group-project/blob/main/RESEARCH.md) · [Build A article](https://am2290445.github.io/-is117-portfolio/build-a/tastee.html)
+- **Supporting Tastee Cafe research:** [Group repository](https://github.com/am2290445/group-project) · [RESEARCH.md](https://github.com/am2290445/group-project/blob/main/RESEARCH.md) · [Build A article]([(https://mishkhurshid.github.io/is117-group-business/)])
 - **Résumé and profiles:** [Résumé](RESUME.md) · [LinkedIn](https://www.linkedin.com/in/aryanna-mason/) · [GitHub](https://github.com/am2290445)
 
 Tastee Cafe is a group concept. The research reviews Dunkin’, Starbucks, and Hamilatte; it does not demonstrate customer preference. Build A and Build B test alternative first-screen presentations for the concept. Menu, hours, prices, and other unconfirmed business details must remain labeled as proposed until the team confirms them. Use the group repository’s team record for individual names and contributions; leave it open for the team to complete.
