@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Aryanna Mason, Business and Information Systems student at NJIT.">
+<title>Aryanna Mason Portfolio — Final</title>
+<style>
+:root{--paper:#f5f5f0;--card:#fffefa;--ink:#202920;--muted:#687267;--line:#d9ded4;--green:#405d48;--pale:#e4ebe2}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 Arial,sans-serif}
+a{color:inherit}
+a:focus-visible,summary:focus-visible{outline:3px solid #789077;outline-offset:4px}
+.shell{width:min(1100px,calc(100% - 36px));margin:auto}
+.nav{position:sticky;top:0;z-index:3;background:#f8f8f3ed;border-bottom:1px solid var(--line)}
+.navin{min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{font-weight:700;text-decoration:none}
+.links{display:flex;gap:20px;flex-wrap:wrap}
+.links a{text-decoration:none;color:var(--muted);font-size:.92rem}
+.hero{padding:70px 0 42px;border-bottom:1px solid var(--line)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:32px;align-items:center}
+.eyebrow,.label{color:var(--green);font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.hero h1{font:400 clamp(3.7rem,9vw,7rem)/.92 Georgia,serif;letter-spacing:-.07em;margin:16px 0}
+.hero p{max-width:620px;color:var(--muted);font-size:1.06rem}
+.hero img{width:100%;height:280px;object-fit:cover;border-radius:16px}
+.section{padding:48px 0 8px;scroll-margin-top:78px}
+.head{display:flex;align-items:baseline;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:13px;margin-bottom:20px;gap:14px}
+.head h2{font:400 clamp(2rem,4vw,3rem)/1.1 Georgia,serif;margin:0;letter-spacing:-.04em}
+.head span{color:var(--green);font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.12em}
+.school{padding:20px 22px;background:var(--card);border:1px solid var(--line);border-radius:12px}
+.school h3{margin:0 0 6px}
+.school p{margin:3px 0;color:var(--muted)}
+.featured{display:grid;grid-template-columns:1fr 1fr;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.featured img{width:100%;height:100%;min-height:320px;object-fit:cover}
+.copy{padding:clamp(24px,4vw,44px);align-self:center}
+.copy h3{font:400 clamp(2rem,4vw,3rem)/1.05 Georgia,serif;margin:10px 0}
+.copy p{color:var(--muted)}
+.actions{display:flex;flex-wrap:wrap;gap:10px 18px;margin-top:20px}
+.actions a{color:var(--green);font-weight:700;text-decoration:none;border-bottom:1px solid var(--green)}
+.secondary{padding:15px 0 0;margin-top:22px;border-top:1px solid var(--line);color:var(--muted)}
+.secondary a{color:var(--green);font-weight:700}
+.groups{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.groups details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:15px 18px}
+.groups summary{cursor:pointer;font-weight:700;color:var(--green)}
+.groups p{color:var(--muted);margin:12px 0 0}
+.contact{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;background:var(--card);border:1px solid var(--line);padding:20px;border-radius:12px}
+.contact a{color:var(--green);font-weight:700;margin-right:14px}
+.foot{padding:32px 0;color:var(--muted);border-top:1px solid var(--line);margin-top:45px}
+.project-layout{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:18px;align-items:start}
+.project-main{min-width:0}
+.project-quick{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.project-quick .eyebrow{margin:0 0 8px}
+.project-quick h3{font:400 1.65rem/1.1 Georgia,serif;margin:0 0 16px}
+.quick-item{padding:15px 0;border-top:1px solid var(--line)}
+.quick-item strong{display:block}
+.quick-actions{display:flex;flex-wrap:wrap;gap:8px 14px;margin-top:8px}
+.quick-actions a{color:var(--green);font-weight:700;text-decoration:none;border-bottom:1px solid var(--green)}
+@media(max-width:850px){
+.project-layout{grid-template-columns:1fr}
+.project-quick-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 18px}
+}
+@media(max-width:700px){
+.navin{align-items:flex-start;flex-direction:column;padding:12px 0}
+.links{gap:10px 15px}
+.hero-grid,.featured{grid-template-columns:1fr}
+.hero{padding:45px 0 30px}
+.hero img{height:220px}
+.featured img{height:220px;min-height:0;grid-row:1}
+.groups{grid-template-columns:1fr}
+.head{align-items:flex-start;flex-direction:column}
+.copy{padding:22px}
+}
+@media(max-width:500px){.project-quick-grid{grid-template-columns:1fr}}
+</style>
+</head>
+
+<body>
+<header class="nav">
+<div class="shell navin">
+<a class="brand" href="#overview">Aryanna Mason Portfolio</a>
+<nav class="links" aria-label="Main navigation">
+<a href="#overview">Overview</a>
+<a href="#education">Education</a>
+<a href="#projects">Projects</a>
+<a href="#skills">Tools and Development</a>
+<a href="#contact">Contact</a>
+</nav>
+</div>
+</header>
+
+<main class="shell">
+
+<section class="hero" id="overview">
+<div class="hero-grid">
+<div>
+<div class="eyebrow">Business and Information Systems</div>
+<h1>Aryanna Mason</h1>
+<p>I’m a Business and Information Systems student at the New Jersey Institute of Technology. I use research, data, and information systems to explore business problems and build solutions.</p>
+</div>
+<img src="assets/build-b-analytics.png" alt="Business and analytics ideas on a desk">
+</div>
+</section>
+
+<section class="section" id="education">
+<div class="head">
+<h2>Education</h2>
+<span>01 / Studies</span>
+</div>
+<article class="school">
+<h3>New Jersey Institute of Technology</h3>
+<p>B.S. Business and Information Systems</p>
+<p>Expected graduation: May 2028</p>
+</article>
+</section>
+
+<section class="section" id="projects">
+<div class="head">
+<h2>Featured Project</h2>
+<span>02 / Selected work</span>
+</div>
+
+<div class="project-layout">
+<div class="project-main">
+
+<article class="featured">
+<img src="assets/elsewhere-a.png" alt="White T-shirt for the Elsewhere clothing brand">
+<div class="copy">
+<div class="label">Individual · Brand and Web</div>
+<h3>Elsewhere — T-Shirt Brand Studio</h3>
+<p>I developed the Sage and Creator brand direction and built an interactive storefront for the Everyday Tee. Shoppers can browse styling photos, shop the white tee or explore other colors, and add or remove individual shirts in the demo bag.</p>
+<div class="actions">
+<a href="build-a/elsewhere.html">Project Story</a>
+<a href="https://am2290445.github.io/is117-tshirtbrand/#style">Project Website</a>
+<a href="https://github.com/am2290445/is117-tshirtbrand">Repository</a>
+</div>
+</div>
+</article>
+
+<div class="secondary">
+<strong>Also explored: Tastee Cafe — IS117 Group Project</strong>
+<p>
+Tastee Cafe is a proposed student-friendly café website concept. The project explores competitor research, menu presentation, and two visual design approaches. My contributions included verifying competitor sources, documenting research findings, and reviewing the group's research for accuracy and consistency.
+</p>
+<div class="quick-actions">
+<a href="https://mishkhurshid.github.io/is117-group-business/">Visit Tastee Cafe Research Website</a>
+<a href="build-a/tastee.html">Project Story</a>
+<a href="https://github.com/am2290445/group-project">My Repository</a>
+<a href="https://github.com/mishkhurshid/is117-group-business">Shared Group Repository</a>
+</div>
+</div>
+
+</div>
+
+<aside class="project-quick" aria-labelledby="project-links-title">
+<p class="eyebrow">Quick access</p>
+<h3 id="project-links-title">Project links</h3>
+
+<div class="project-quick-grid">
+
+<div class="quick-item">
+<strong>Elsewhere — T-Shirt Brand Studio</strong>
+<div class="quick-actions">
+<a href="build-a/elsewhere.html">Project Story</a>
+<a href="https://am2290445.github.io/is117-tshirtbrand/#style">Project Website</a>
+<a href="https://github.com/am2290445/is117-tshirtbrand">Repository</a>
+</div>
+</div>
+
+<div class="quick-item">
+<strong>Tastee Cafe — IS117 Group Project</strong>
+<div class="quick-actions">
+<a href="https://mishkhurshid.github.io/is117-group-business/">Live Website</a>
+<a href="build-a/tastee.html">Project Story</a>
+<a href="https://github.com/am2290445/group-project">My Repository</a>
+<a href="https://github.com/mishkhurshid/is117-group-business">Shared Repository</a>
+</div>
+</div>
+
+</div>
+</aside>
+</div>
+</section>
+
+<section class="section" id="skills">
+<div class="head">
+<h2>Tools and Development</h2>
+<span>03 / Learning</span>
+</div>
+
+<div class="groups">
+<details>
+<summary>Programming and Web</summary>
+<p>Examples of what I’m learning include Python and JavaScript basics, writing HTML and CSS, and making websites work on phones and computers.</p>
+</details>
+
+<details>
+<summary>Data and Information Systems</summary>
+<p>Examples include organizing information, understanding how databases store it, mapping how information moves through a business, and using data to answer questions.</p>
+</details>
+
+<details>
+<summary>Development Tools</summary>
+<p>Examples include using Git and GitHub to track code changes, VS Code to edit projects, and Node.js and npm to work with web projects.</p>
+</details>
+
+<details>
+<summary>Productivity Software</summary>
+<p>Examples include using Word to write, Excel to organize information and work with data, and PowerPoint to present ideas.</p>
+</details>
+
+<details>
+<summary>Topics I’m Exploring</summary>
+<p>Areas I’m interested in exploring further include artificial intelligence, data engineering, business intelligence, information systems, and databases.</p>
+</details>
+</div>
+</section>
+
+<section class="section" id="contact">
+<div class="head">
+<h2>Contact</h2>
+<span>04 / Connect</span>
+</div>
+
+<div class="contact">
+Explore my résumé, professional profile, and code.
+<div>
+<a href="https://github.com/am2290445/-is117-portfolio/blob/main/RESUME.md">Résumé</a>
+<a href="https://www.linkedin.com/in/aryanna-mason/">LinkedIn</a>
+<a href="https://github.com/am2290445">GitHub</a>
+</div>
+</div>
+</section>
+
+<footer class="foot">© 2026 Aryanna Mason</footer>
+</main>
+</body>
+</html>
